@@ -9,10 +9,10 @@ I'm a volunteer web developer contributing to Fabrecs, and I'm open to junior so
 ## 🛠️ Technical Skills
 
 - **Frontend:** JavaScript, React, Next.js, HTML, CSS, Tailwind CSS; foundational TypeScript.
-- **Backend and APIs:** Node.js, Express, REST APIs, Next.js Server Actions, Supabase Edge Functions (Deno).
-- **Databases:** MongoDB, Mongoose, PostgreSQL, SQL.
+- **Backend and APIs:** Node.js, Express, REST APIs (CRUD), Next.js Server Actions, Supabase Edge Functions (Deno), user authentication (JWT).
+- **Databases:** MongoDB, Mongoose, PostgreSQL, SQL, Supabase.
 - **GIS and spatial data:** ArcGIS (Pro, ModelBuilder, basic ArcPy), QGIS, PostGIS.
-- **Development workflow:** Git, GitHub, GitLab, Jira, ClickUp, Trello, code reviews and functional testing.
+- **Development workflow:** Git, GitHub, GitLab, Jira, ClickUp, Trello, code reviews, manual functional, visual and responsive testing.
 
 ---
 
@@ -26,14 +26,14 @@ An e-commerce platform connecting recycled fabric suppliers and brands.
 
 **My contributions**
 
-- Developed the Add Fabric form for administrators, including dynamic fields and React state management.
-- Connected the form to the backend and database by developing a Next.js Server Action and a Supabase Edge Function, including server-side validation and error handling.
-- Contributed to role-aware dashboard functionality using existing user-role information.
-- Worked with Agile tickets, feature branches, merge requests, code reviews and functional testing in a shared codebase.
+- Developed the fabric input feature: a React form with dynamic fields, a Next.js Server Action and the `add-fabric` Supabase Edge Function, with server-side validation, error handling and storage in PostgreSQL.
+- Developed the `get-user-role` Supabase Edge Function and made the user's role available in the existing AuthContext for role-based dashboard tabs.
+- Implemented server-side, role-based order filtering: administrators see all orders, customers only their own.
+- Worked with tickets, feature branches, merge requests, code reviews and functional testing in a shared codebase.
 
 **Project stack:** React, Next.js, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Deno.
 
-[Project website](https://www.sourcefabrecs.com/)
+[Project website](https://www.sourcefabrecs.com/) · [Repository](https://gitlab.com/womenscodingclub/fabric_project)
 
 ### Rotterdam Women in Tech — Community website
 
@@ -43,14 +43,14 @@ A community website supporting women in technology.
 
 **My contributions**
 
-- Developed the About Us section layout and its mobile adaptation, and worked on card-switching animations.
-- Contributed to the Contribute section cards and adapted an existing sign-up form for mentee applications.
-- Implemented UI animations for all four Contribute section forms.
-- Collaborated in sprints using feature branches, merge requests and manual functional testing.
+- Built the About Us section with reusable React components, a clickable card-switching animation and a responsive mobile layout.
+- Developed reusable, data-driven Contribute cards with CSS hover animations and modals that open the matching sign-up form.
+- Developed the mentee sign-up form on top of a shared form component, with email validation and a confirmation message.
+- Reviewed colleagues' work through functional, visual and responsive testing and code reviews.
 
 **Project stack:** JavaScript, React, HTML, CSS.
 
-[Project website](https://www.rotterdamwomenintech.nl/)
+[Project website](https://www.rotterdamwomenintech.nl/) · [Repository](https://gitlab.com/womenscodingclub/rwit-website)
 
 ---
 
@@ -58,7 +58,7 @@ A community website supporting women in technology.
 
 ### MyRecipes — MERN recipe manager
 
-_Social Hackers Academy final project (2025)_
+*Social Hackers Academy final project (2025)*
 
 A personal recipe management application designed to help users store, organize and retrieve their recipes in one place.
 
@@ -74,7 +74,7 @@ A personal recipe management application designed to help users store, organize 
 
 ### Urban Tree Spatial Decision Support System (SDSS)
 
-_Ongoing_
+*Ongoing*
 
 A geospatial data foundation for urban tree management and municipal decision-making. I have designed a spatial database and performed data processing, spatial joins and ETL workflows. A backend API and WebGIS frontend are planned extensions.
 
