@@ -58,14 +58,6 @@ A community website supporting women in technology.
 
 ### MyRecipes — MERN recipe manager
 
-*Social Hackers Academy final project (2025)*
-
-A personal recipe management application designed to help users store, organize and retrieve their recipes in one place.
-
-**What I built**
-
-### MyRecipes — MERN recipe manager
-
 *Social Hackers Academy final project (2025–2026)*
 
 A full-stack application for managing personal recipes and browsing community recipes. Originally developed in 2025, further improved and deployed in 2026.
