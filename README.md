@@ -64,13 +64,27 @@ A personal recipe management application designed to help users store, organize 
 
 **What I built**
 
+### MyRecipes — MERN recipe manager
+
+*Social Hackers Academy final project (2025–2026)*
+
+A full-stack application for managing personal recipes and browsing community recipes. Originally developed in 2025, further improved and deployed in 2026.
+
+**What I built**
+
 - Researched requirements, defined MVP priorities, designed Figma wireframes and modelled the database; planned development tasks in Trello.
-- Built a React frontend and an Express REST API connected to MongoDB, with separate routes, controllers, models and authentication middleware.
-- Implemented recipe CRUD, JWT authentication and bcrypt password hashing; developed recipe browsing with pagination.
+- Developed a React frontend and an Express REST API with MongoDB and Mongoose, supporting CRUD and pagination.
+- Implemented JWT authentication, bcrypt password hashing, ownership-based authorization and login rate limiting.
+- Implemented data transformation, frontend and backend validation, and error handling.
+- Performed manual API, functional, authorization, integration and regression testing.
+- Resolved known backend dependency vulnerabilities and established separate development and production environments.
+- Deployed the frontend on Netlify and the backend on Render, using MongoDB Atlas as the cloud database.
 
-**Project stack:** JavaScript, React, Vite, Node.js, Express, MongoDB, Mongoose, JWT, bcrypt, HTML, CSS.
+**Project stack:** JavaScript, React, Vite, Node.js, Express, MongoDB, Mongoose, JWT, bcrypt, HTML, CSS, Netlify, Render, MongoDB Atlas.
 
-[Repository](https://github.com/pris1/MyRecipes)
+**Testing tools:** Thunder Client and Chrome DevTools.
+
+[Live demo](https://myrecipesaregood.netlify.app) · [Repository](https://github.com/pris1/MyRecipes)
 
 ### Urban Tree Spatial Decision Support System (SDSS)
 
